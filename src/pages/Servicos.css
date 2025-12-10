@@ -1,0 +1,41 @@
+.Servicos-container {
+  background-image: url('../assets/Serviços.png');
+  width: 1920px;
+  height: 450px;
+  background-size: cover;
+}
+
+.subtitulo {
+  margin-top: 10px;
+  margin-bottom: 40px;
+  font-size: 18px;
+  color: #444;
+}
+
+.servicos-grid {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+
+.card {
+  background: #fff;
+  width: 280px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px pink;
+}
+
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.card h2 {
+  margin-bottom: 10px;
+  font-size: 22px;
+}

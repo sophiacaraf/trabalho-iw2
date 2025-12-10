@@ -1,0 +1,39 @@
+/* Barra de navegação */
+.navbar {
+  width: 100%;
+  padding: 20px 20px;
+  background-color: hotpink;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0px 4px 12px pink;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+}
+
+.links {
+  display: flex;
+  gap: 30px;
+}
+
+.links a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.links a:hover {
+  background-color: white;
+  color: hotpink;
+}
+
+

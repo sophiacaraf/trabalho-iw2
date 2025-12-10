@@ -1,0 +1,21 @@
+.home-container {
+  background-image: url('../assets/Início.png');
+  width: 1920px;
+  height: 450px;
+  background-size: cover;
+}
+
+.botao {
+  display: inline-block;
+  padding: 12px 20px;
+  background-color: hotpink;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.botao:hover {
+  background-color: deeppink;
+}

@@ -1,0 +1,77 @@
+.Contato-container{
+  background-image: url('../assets/Contato.png');
+  width: 1920px;
+  height: 450px;
+  background-size: cover;
+}
+
+
+.contato-grid {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+
+
+.contato-info {
+  background: #fff;
+  padding: 25px;
+  width: 330px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px pink;
+  text-align: left;
+}
+
+.contato-info h2 {
+  margin-top: 10px;
+  margin-bottom: 8px;
+}
+
+.contato-info p {
+  line-height: 1.6;
+  color: #444;
+}
+
+
+.contato-form {
+  background: #fff;
+  padding: 25px;
+  width: 330px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px pink;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+
+.contato-form h2 {
+  margin-bottom: 10px;
+}
+
+.contato-form input,
+.contato-form textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+.contato-form textarea {
+  height: 120px;
+}
+
+.contato-form button {
+  margin-top: 10px;
+  padding: 12px;
+  background-color: hotpink;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.contato-form button:hover {
+  background-color: deeppink;
+}
